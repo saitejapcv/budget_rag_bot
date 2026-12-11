@@ -3,7 +3,6 @@ langchain-groq
 python-dotenv
 langchain-classic
 langchain-astradb
-langchain-groq
 langchain-huggingface
 greenlet
 sentence-transformers
