@@ -6,3 +6,4 @@ langchain-astradb
 langchain-groq
 langchain-huggingface
 greenlet
+sentence-transformers
