@@ -5,3 +5,4 @@ langchain-classic
 langchain-astradb
 langchain-groq
 langchain-huggingface
+greenlet
